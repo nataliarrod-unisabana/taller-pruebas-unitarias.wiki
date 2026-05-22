@@ -12,7 +12,7 @@ Jest con la opción --coverage, equivalente a JaCoCo en el ecosistema Java.
 
 Se adjunta captura del reporte generado en la terminal:
 
-[INSERTAR CAPTURA AQUÍ]
+<img width="684" height="518" alt="image" src="https://github.com/user-attachments/assets/00f6b615-6678-4251-82ea-f0a3c3ec038f" />
 
 ## Análisis de métricas
 
