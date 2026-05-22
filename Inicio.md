@@ -34,3 +34,21 @@ Este taller implementa un sistema de registro de votantes para la Registraduría
 ## Alcance del taller
 
 Implementación de pruebas unitarias con TDD sobre la capa de dominio, sin dependencias externas de bases de datos ni servicios HTTP, siguiendo los principios de Clean Architecture.
+
+## Enlaces al código
+
+### Modelos
+- [Gender.ts](https://github.com/nataliarrod-unisabana/taller-pruebas-unitarias/blob/main/src/domain/model/Gender.ts)
+- [Person.ts](https://github.com/nataliarrod-unisabana/taller-pruebas-unitarias/blob/main/src/domain/model/Person.ts)
+- [RegisterResult.ts](https://github.com/nataliarrod-unisabana/taller-pruebas-unitarias/blob/main/src/domain/model/RegisterResult.ts)
+
+### Servicio
+- [Registry.ts](https://github.com/nataliarrod-unisabana/taller-pruebas-unitarias/blob/main/src/domain/service/Registry.ts)
+- [voterRules.ts](https://github.com/nataliarrod-unisabana/taller-pruebas-unitarias/blob/main/src/domain/service/voterRules.ts)
+- [voterConstants.ts](https://github.com/nataliarrod-unisabana/taller-pruebas-unitarias/blob/main/src/domain/service/voterConstants.ts)
+
+### Pruebas
+- [Registry.test.ts](https://github.com/nataliarrod-unisabana/taller-pruebas-unitarias/blob/main/test/domain/service/Registry.test.ts)
+
+### Gestión de defectos
+- [defectos.md](https://github.com/nataliarrod-unisabana/taller-pruebas-unitarias/blob/main/defectos.md)
