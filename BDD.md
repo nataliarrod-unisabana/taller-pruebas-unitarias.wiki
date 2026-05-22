@@ -1,4 +1,4 @@
-# BDD (Behavior Driven Development)
+# BDD
 
 ## ¿Qué es BDD?
 
