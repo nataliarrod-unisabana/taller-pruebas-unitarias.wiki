@@ -1,6 +1,6 @@
 ## Taller TDD
 
-- [Inicio](Inicio)
+- [Home](Home)
 - [TDD - Historia Red Green Refactor](TDD---Historia-Red-Green-Refactor)
 - [Patrón AAA](Patrón-AAA)
 - [Clases de Equivalencia y Valores Límite](Clases-de-Equivalencia-y-Valores-Límite)
