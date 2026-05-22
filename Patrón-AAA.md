@@ -12,21 +12,13 @@ Cada prueba se divide en tres pasos:
 
 ## ¿Por qué no usamos comentarios?
 
-Decidi que el nombre de cada prueba debe ser suficientemente descriptivo para no necesitar comentarios. Adoptamos la convención:
+Una prueba bien escrita no debería necesitar comentarios para explicarse. Si el nombre del método describe claramente el contexto, la acción y el resultado esperado, los comentarios se vuelven redundantes y agregan ruido al código.
+
+Por esta razón adoptamos la convención:
 
     given [contexto] when [acción] then [resultado esperado]
 
-## Ejemplo
-
-    test('given voter aged 17 when register then returns underage', () => {
-      const voter = new Person(2, 'Maria', 17, Gender.FEMALE, true);
-      const result = registry.registerVoter(voter);
-      expect(result).toBe(RegisterResult.UNDERAGE);
-    });
-
-- **Arrange** → se crea una persona de 17 años, viva, con id válido
-- **Act** → se llama a registerVoter con ese votante
-- **Assert** → se verifica que el resultado sea UNDERAGE
+Esta convención viene del enfoque BDD y permite que cada prueba cuente su propia historia en lenguaje natural, facilitando la lectura tanto para desarrolladores como para personas del área de negocio.
 
 ## Caso especial - sin Arrange
 
