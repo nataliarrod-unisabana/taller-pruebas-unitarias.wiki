@@ -26,14 +26,10 @@ Este taller implementa un sistema de registro de votantes para la Registraduría
 
 ## Estructura del proyecto
 
-src/
-domain/
-model/       → Person, Gender, RegisterResult
-service/     → Registry, voterRules, voterConstants
-test/
-domain/
-service/     → Registry.test.ts
-defectos.md
+- `src/domain/model/`  Person, Gender, RegisterResult
+- `src/domain/service/`  Registry, voterRules, voterConstants
+- `test/domain/service/`  Registry.test.ts
+- `defectos.md` registro de defectos encontrados
 
 ## Alcance del taller
 
